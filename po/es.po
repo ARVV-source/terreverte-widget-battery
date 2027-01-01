@@ -36,11 +36,5 @@ msgstr "%1 min"
 msgid "%1 h %2 min"
 msgstr "%1 h %2 min"
 
-msgid "Charging at %1 W"
-msgstr "Entran %1 W"
-
-msgid "Using %1 W"
-msgstr "Gasta %1 W"
-
 msgid "Health %1%"
 msgstr "Salud %1%"

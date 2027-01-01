@@ -4,6 +4,6 @@ var d = desktops()[0];
 if (d.widgets("terreverte.widget.battery").length > 0) {
     print("already there");
 } else {
-    d.addWidget("terreverte.widget.battery", 48, 670, 400, 96); // x, y, width, height
+    d.addWidget("terreverte.widget.battery", 48, 400, 400, 96); // x, y, width, height
     print("added");
 }

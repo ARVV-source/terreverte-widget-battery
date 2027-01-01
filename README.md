@@ -8,10 +8,12 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/battery.png" width="480" alt="The widget at 78%, with 3 h 42 min left, using 11.4 W">
+  <img src="screenshots/battery.png" width="424" alt="The widget at 86%, with the time left and the watts in use">
 </p>
 
 It uses the system colors.
+
+Battery health shows when the pointer is over the widget.
 
 The watts come from the `lmsensors/BAT0-acpi-0/power1` sensor. If your battery has another name, find it with `kstatsviewer --list` and change it in `package/contents/ui/main.qml`.
 
@@ -26,6 +28,8 @@ To move it or resize it: right-click the desktop → Enter Edit Mode.
 
 The interface is in English, with a Spanish translation. To add a language, copy `po/es.po` to `po/<code>.po` and translate it.
 
+The big numbers use [Outfit](https://github.com/Outfitio/Outfit-Fonts), by the Outfit Project Authors (SIL Open Font License 1.1): only its medium weight. The license is next to the font.
+
 ## More from Terreverte
 
 Small pieces for a calm KDE desktop. Each one works on its own.
@@ -38,7 +42,7 @@ Small pieces for a calm KDE desktop. Each one works on its own.
 | [Launcher](https://github.com/ARVV-source/terreverte-launcher) | full-screen app menu |
 | [Clock](https://github.com/ARVV-source/terreverte-widget-clock) | big clock and date |
 | [Music](https://github.com/ARVV-source/terreverte-widget-music) | what is playing |
-| [Resources](https://github.com/ARVV-source/terreverte-widget-resources) | CPU, RAM, GPU and disk in rings |
+| [Resources](https://github.com/ARVV-source/terreverte-widget-resources) | CPU, RAM, GPU and disk |
 | [Notes](https://github.com/ARVV-source/terreverte-widget-notes) | quick notes |
 | [Comics](https://github.com/ARVV-source/terreverte-widget-comics) | a random comic panel |
 | [World Loading](https://github.com/ARVV-source/terreverte-world-splash) | login splash with chunks |
